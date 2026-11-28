@@ -6,7 +6,7 @@
 
 I build intelligent, human-centered software - from real-time web applications to machine-learning systems that turn data into useful decisions.
 
-[Portfolio](https://neevjain.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/neevj2006) · [Email](mailto:neevj2006@gmail.com)
+[Portfolio](https://neevjain.dev/) · [LinkedIn](https://www.linkedin.com/in/neevj2006) · [Email](mailto:neevj2006@gmail.com)
 
 </div>
 
